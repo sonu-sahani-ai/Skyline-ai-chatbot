@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login</title>
+
+<style>
+body{
+  font-family:system-ui,sans-serif;
+  background:#f4f6f9;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  margin:0;
+}
+
+.card{
+  background:#fff;
+  padding:30px;
+  border-radius:12px;
+  width:320px;
+  box-shadow:0 4px 20px rgba(0,0,0,.1);
+}
+
+h2{
+  text-align:center;
+  margin-bottom:20px;
+  color:#1a3c6e;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  margin-bottom:15px;
+  border:1px solid #ddd;
+  border-radius:8px;
+  box-sizing:border-box;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  background:#1a3c6e;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+}
+
+button:hover{
+  opacity:.9;
+}
+
+.error{
+  color:red;
+  text-align:center;
+  margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <h2>CRM Admin Login</h2>
+
+  <!-- ⭐ FORM ADDED -->
+  <form id="loginForm">
+
+    <input
+      type="password"
+      id="password"
+      placeholder="Enter Password"
+      required
+    >
+
+    <button type="submit">
+      Login
+    </button>
+
+  </form>
+
+  <div id="error" class="error"></div>
+
+</div>
+
+<script>
+
+document.getElementById("loginForm").addEventListener("submit", async function(e){
+
+  e.preventDefault(); // stop reload
+
+  const password =
+    document.getElementById("password").value;
+
+  const errorBox =
+    document.getElementById("error");
+
+  errorBox.textContent = "";
+
+  try{
+
+    const res = await fetch("/admin-login", {
+      method:"POST",
+      headers:{
+        "Content-Type":"application/json"
+      },
+      body:JSON.stringify({ password })
+    });
+
+    const data = await res.json();
+
+    if(data.success){
+      window.location.href = "/leads";
+    }else{
+      errorBox.textContent = "Wrong Password";
+    }
+
+  }catch(err){
+    errorBox.textContent = "Server Error";
+  }
+
+});
+
+</script>
+
+</body>
+</html>
+

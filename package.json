@@ -1,0 +1,17 @@
+{
+  "name": "realestate-ai-chatbot",
+  "version": "1.0.0",
+  "description": "Real Estate RAG + Lead Capture AI Chatbot — by YourAI.dev",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "express-session": "^1.19.0",
+    "mongoose": "^9.6.3"
+  }
+}
