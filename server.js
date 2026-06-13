@@ -11,18 +11,23 @@ const session = require("express-session");
 const path = require("path");
 const fs = require("fs");
 require("dotenv").config();
-
+const MongoStore = require('connect-mongo');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.use(express.json());
 app.use(cors());
+
+
 app.use(
   session({
-    secret: "mySuperSecretKey123",
+    secret: process.env.SESSION_SECRET || "mySuperSecretKey123",
     resave: false,
     saveUninitialized: false,
+    store: MongoStore.create({
+      mongoUrl: process.env.MONGO_URI
+    }),
     cookie: {
       maxAge: 24 * 60 * 60 * 1000
     }
