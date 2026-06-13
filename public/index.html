@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Horizon Realty — AI Property Assistant</title>
+<title>Skyline Realty — AI Property Assistant</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
-  --navy:    #1a3c6e;
-  --navy2:   #0f2548;
-  --gold:    #c9a84c;
-  --gold2:   #e8c97a;
+  --navy:    #391a6e;
+  --navy2:   #0e336d;
+  --gold:    #644b08;
+  --gold2:   #d1ab4d;
   --cream:   #faf8f5;
   --white:   #ffffff;
   --border:  #e8e0d0;
@@ -256,7 +256,7 @@ body::before {
   <div class="brand-bar">
     <div class="brand-logo">
       <div class="brand-icon">🏢</div>
-      <div class="brand-name">Horizon <span>Realty</span></div>
+      <div class="brand-name">Skyline <span>Realty</span></div>
     </div>
     <div class="rera-badge">RERA Registered</div>
   </div>
@@ -278,18 +278,18 @@ body::before {
     </div>
 
     <div class="proj-strip">
-      <div class="proj-pill" onclick="quick('Tell me about Horizon Sky in Powai')">
-        <div class="proj-pill-name">Horizon Sky</div>
+      <div class="proj-pill" onclick="quick('Tell me about Skyline Sky in Powai')">
+        <div class="proj-pill-name">Skyline Sky</div>
         <div class="proj-pill-loc">📍 Powai</div>
         <div class="proj-pill-price">From ₹85L</div>
       </div>
-      <div class="proj-pill" onclick="quick('Tell me about Horizon Greens in Thane')">
-        <div class="proj-pill-name">Horizon Greens</div>
+      <div class="proj-pill" onclick="quick('Tell me about Skyline Greens in Thane')">
+        <div class="proj-pill-name">Skyline Greens</div>
         <div class="proj-pill-loc">📍 Thane West</div>
         <div class="proj-pill-price">From ₹52L</div>
       </div>
-      <div class="proj-pill" onclick="quick('Tell me about Horizon Elite in Navi Mumbai')">
-        <div class="proj-pill-name">Horizon Elite</div>
+      <div class="proj-pill" onclick="quick('Tell me about Skyline Elite in Navi Mumbai')">
+        <div class="proj-pill-name">Skyline Elite</div>
         <div class="proj-pill-loc">📍 Navi Mumbai</div>
         <div class="proj-pill-price">From ₹1.1Cr</div>
       </div>
@@ -342,7 +342,7 @@ body::before {
   let history   = [];
   let busy      = false;
 
-  const WELCOME = "Namaste! I'm Priya, your AI property advisor at Horizon Realty.\n\nWe have beautiful homes in Powai, Thane and Navi Mumbai — starting from ₹52 Lakhs. Are you looking for a home to live in or an investment? And what's your rough budget? I'll find the best option for you!";
+  const WELCOME = "Namaste! I'm Priya, your AI property advisor at Skyline Realty.\n\nWe have beautiful homes in Powai, Thane and Navi Mumbai — starting from ₹52 Lakhs. Are you looking for a home to live in or an investment? And what's your rough budget? I'll find the best option for you!";
 
   // ── HELPERS ────────────────────────────────────────────────
   function ts() { return new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }); }
@@ -361,7 +361,7 @@ body::before {
     t = t.replace(/((?:\u20b9|Rs\.?\s*)[\d,.]+\s*(?:L|Lac|Lakh|Cr|Crore)?)/gi,
         "<strong>$1</strong>");
     // Bold project names
-    t = t.replace(/\b(Horizon Sky|Horizon Greens|Horizon Elite|Horizon Realty)\b/g,
+    t = t.replace(/\b(Skyline Sky|Skyline Greens|Skyline Elite|Skyline Realty)\b/g,
         "<strong>$1</strong>");
     // Bold locations
     t = t.replace(/\b(Powai|Thane|Navi Mumbai|Kharghar|Ghodbunder|Mumbai)\b/g,
@@ -455,17 +455,17 @@ body::before {
                 <label>Select Property</label>
                 <select id="${uid}p" onchange="emiToggleCustom('${uid}')">
                   <option value="">— Choose a property —</option>
-                  <optgroup label="Horizon Sky (Powai)">
+                  <optgroup label="Skyline Sky (Powai)">
                     <option value="8500000">Sky 1BHK — ₹85L</option>
                     <option value="13500000">Sky 2BHK — ₹1.35Cr</option>
                     <option value="21000000">Sky 3BHK — ₹2.1Cr</option>
                   </optgroup>
-                  <optgroup label="Horizon Greens (Thane)">
+                  <optgroup label="Skyline Greens (Thane)">
                     <option value="5200000">Greens 1BHK — ₹52L</option>
                     <option value="8200000">Greens 2BHK — ₹82L</option>
                     <option value="11000000">Greens 2.5BHK — ₹1.1Cr</option>
                   </optgroup>
-                  <optgroup label="Horizon Elite (Navi Mumbai)">
+                  <optgroup label="Skyline Elite (Navi Mumbai)">
                     <option value="11500000">Elite 2BHK — ₹1.15Cr</option>
                     <option value="16500000">Elite 3BHK — ₹1.65Cr</option>
                     <option value="38000000">Elite Penthouse — ₹3.8Cr</option>

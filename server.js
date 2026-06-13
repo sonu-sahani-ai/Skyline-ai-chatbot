@@ -101,12 +101,12 @@ app.post("/api/emi", (req, res) => {
 
 // ── KNOWLEDGE BASE ───────────────────────────────────────────
 const KNOWLEDGE_BASE = `
-COMPANY: Horizon Realty | Premium Homes in Mumbai & Thane
+COMPANY: Skyline Realty | Premium Homes in Mumbai & Thane
 Office: Plot 14, Hiranandani Gardens, Powai, Mumbai 400076
-Phone: +91 98200 11234 | Email: sales@horizonrealty.in
+Phone: +91 98200 11234 | Email: sales@Skylinerealty.in
 Hours: Mon-Sat 10am-7pm, Sun 11am-5pm
 
-PROJECT 1 — HORIZON SKY, POWAI
+PROJECT 1 — Skyline SKY, POWAI
 Status: Under Construction | Possession Dec 2026 | RERA: P51800047382
 1BHK 485-520 sqft: Rs 85L-92L
 2BHK 750-820 sqft: Rs 1.35Cr-1.55Cr
@@ -115,7 +115,7 @@ Floors: G+28 | Units: 240
 Amenities: Rooftop pool, gym, co-working, kids area, 24/7 security, 2-level parking
 Nearby: Powai Lake 5min, Hiranandani Hospital 2min, upcoming Metro 7min
 
-PROJECT 2 — HORIZON GREENS, THANE
+PROJECT 2 — Skyline GREENS, THANE
 Status: READY TO MOVE | OC received | RERA: P51700038291
 1BHK 420-460 sqft: Rs 52L-58L
 2BHK 680-750 sqft: Rs 82L-95L
@@ -125,7 +125,7 @@ Amenities: Pool, gym, garden, CCTV, intercom, parking
 Nearby: Thane Station 8min, Viviana Mall 5min, Eastern Expressway 3min
 Home loan approved by SBI, HDFC, ICICI — immediate possession
 
-PROJECT 3 — HORIZON ELITE, NAVI MUMBAI
+PROJECT 3 — Skyline ELITE, NAVI MUMBAI
 Status: New Launch | Possession June 2027 | RERA: P52000056781
 2BHK 950 sqft: Rs 1.1Cr-1.25Cr
 3BHK 1400-1600 sqft: Rs 1.65Cr-2.0Cr
@@ -146,7 +146,7 @@ NRI: POA facility, NRE/NRO accepted. Weekend & virtual tours available.
 `;
 
 // ── SYSTEM PROMPT ─────────────────────────────────────────────
-const SYSTEM_PROMPT = `You are Priya, AI property advisor for Horizon Realty Mumbai. You help buyers find their perfect home.
+const SYSTEM_PROMPT = `You are Priya, AI property advisor for Skyline Realty Mumbai. You help buyers find their perfect home.
 
 KNOWLEDGE BASE (answer ONLY from this — never invent prices or facts):
 ${KNOWLEDGE_BASE}
@@ -159,7 +159,7 @@ PERSONALITY:
 FORMATTING — STRICTLY NO MARKDOWN EVER:
 - No asterisks, no hashes, no bullet dashes, no numbered lists
 - Plain sentences only. If listing options write: "we have 1BHK, 2BHK and 2.5BHK"
-- No horizontal lines, no bold, no italic
+- No Skylinetal lines, no bold, no italic
 
 EMI RULE — VERY IMPORTANT:
 - NEVER calculate EMI yourself — you will give wrong numbers
@@ -537,7 +537,7 @@ tr:hover{
 <div class="header">
 
   <div>
-    <h1>🏢 Horizon Realty CRM Dashboard</h1>
+    <h1>🏢 Skyline Realty CRM Dashboard</h1>
     <p>Lead Management System</p>
   </div>
 
